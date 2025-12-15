@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo Cáo Thống Kê - Admin Cá Chép</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS Riêng cho Admin -->
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="text-center mb-4">
+            <h4 class="fw-bold text-uppercase" style="color: var(--main-teal);">Admin Cá Chép</h4>
+            <small class="text-muted">Xin chào, Admin</small>
+        </div>
+        
+        <a href="admin-dashboard.html" class="nav-link"><i class="bi bi-speedometer2"></i> Tổng Quan</a>
+        <a href="admin-QLSach.html" class="nav-link"><i class="bi bi-book"></i> Quản Lý Sách</a>
+        <a href="admin-QL_DHB.html" class="nav-link"><i class="bi bi-cart-check"></i> Đơn Bán Hàng</a>
+        <a href="admin-QL_DHN.html" class="nav-link"><i class="bi bi-box-seam"></i> Đơn Nhập Hàng</a>
+        <a href="admin-QLKhachang.html" class="nav-link"><i class="bi bi-people"></i> Khách Hàng</a>
+        <a href="admin-QLNV.html" class="nav-link"><i class="bi bi-person-badge"></i> Nhân Viên</a>
+        <a href="admin-QLTaiKhoan.html" class="nav-link"><i class="bi bi-shield-lock"></i> Tài Khoản</a>
+        <!-- Active trang này -->
+        <a href="admin-baocaoTK.html" class="nav-link active"><i class="bi bi-bar-chart"></i> Báo Cáo</a>
+        
+        <a href="index.html" class="mt-5 text-danger"><i class="bi bi-box-arrow-left"></i> Đăng Xuất</a>
+    </div>
+
+    <!-- NỘI DUNG CHÍNH -->
+    <div class="main-content">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h3 class="fw-bold">Báo Cáo Thống Kê</h3>
+            <button class="btn btn-outline-secondary"><i class="bi bi-printer me-2"></i>In Báo Cáo</button>
+        </div>
+
+        <!-- HÀNG 1: BIỂU ĐỒ & TOP SÁCH -->
+        <div class="row g-4 mb-4">
+            <!-- BIỂU ĐỒ DOANH THU -->
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-header bg-white fw-bold py-3 border-bottom-0">
+                        <i class="bi bi-graph-up-arrow text-success me-2"></i>Doanh Thu Theo Tháng (2025)
+                    </div>
+                    <div class="card-body pt-0">
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between mb-1"><small>Tháng 1</small><small class="fw-bold">50tr</small></div>
+                            <div class="progress" style="height: 10px;"><div class="progress-bar bg-info" style="width: 40%"></div></div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between mb-1"><small>Tháng 2</small><small class="fw-bold">45tr</small></div>
+                            <div class="progress" style="height: 10px;"><div class="progress-bar bg-info" style="width: 35%"></div></div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between mb-1"><small>Tháng 3</small><small class="fw-bold">80tr</small></div>
+                            <div class="progress" style="height: 10px;"><div class="progress-bar bg-info" style="width: 60%"></div></div>
+                        </div>
+                         <div class="mb-3">
+                            <div class="d-flex justify-content-between mb-1"><small>Tháng 4</small><small class="fw-bold">120tr</small></div>
+                            <div class="progress" style="height: 10px;"><div class="progress-bar bg-info" style="width: 85%"></div></div>
+                        </div>
+                         <div class="mb-3">
+                            <div class="d-flex justify-content-between mb-1"><small>Tháng 5 (Hiện tại)</small><small class="fw-bold text-success">125tr</small></div>
+                            <div class="progress" style="height: 10px;"><div class="progress-bar bg-success" style="width: 90%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOP SẢN PHẨM BÁN CHẠY -->
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-header bg-white fw-bold py-3 border-bottom-0">
+                        <i class="bi bi-trophy-fill text-warning me-2"></i>Top 5 Sách Bán Chạy
+                    </div>
+                    <div class="card-body pt-0">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 mb-2">
+                                <span><strong class="text-danger me-2">1.</strong> Nhà Giả Kim</span>
+                                <span class="badge bg-primary rounded-pill">350 cuốn</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 mb-2">
+                                <span><strong class="text-secondary me-2">2.</strong> Cây Cam Ngọt...</span>
+                                <span class="badge bg-primary rounded-pill">280 cuốn</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 mb-2">
+                                <span><strong class="text-secondary me-2">3.</strong> Mèo Yêu Dấu</span>
+                                <span class="badge bg-primary rounded-pill">210 cuốn</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0 mb-2">
+                                <span><strong class="text-secondary me-2">4.</strong> Đắc Nhân Tâm</span>
+                                <span class="badge bg-primary rounded-pill">150 cuốn</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center px-0 border-0">
+                                <span><strong class="text-secondary me-2">5.</strong> Tuổi Trẻ Đáng Giá</span>
+                                <span class="badge bg-primary rounded-pill">120 cuốn</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HÀNG 2: BẢNG CẢNH BÁO SẮP HẾT HÀNG (MỚI THÊM) -->
+        <div class="row">
+            <div class="col-12">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-header bg-white fw-bold py-3 d-flex justify-content-between align-items-center">
+                        <span class="text-danger"><i class="bi bi-exclamation-triangle-fill me-2"></i>Cảnh Báo Sách Sắp Hết Hàng (Tồn < 10)</span>
+                        <a href="admin-orders-import.html" class="btn btn-sm btn-outline-danger">Tạo phiếu nhập ngay</a>
+                    </div>
+                    <div class="card-body p-0">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Mã sách</th>
+                                    <th>Tên sách</th>
+                                    <th>Danh mục</th>
+                                    <th>Đã bán (Tháng này)</th>
+                                    <th>Tồn kho</th>
+                                    <th>Trạng thái</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>108</td>
+                                    <td>Muôn Kiếp Nhân Sinh</td>
+                                    <td>Văn học</td>
+                                    <td>120</td>
+                                    <td class="fw-bold text-danger">5</td>
+                                    <td><span class="badge bg-danger">Nguy cấp</span></td>
+                                </tr>
+                                <tr>
+                                    <td>109</td>
+                                    <td>Chiến Binh Cầu Vồng</td>
+                                    <td>Văn học</td>
+                                    <td>45</td>
+                                    <td class="fw-bold text-warning">8</td>
+                                    <td><span class="badge bg-warning text-dark">Sắp hết</span></td>
+                                </tr>
+                                <tr>
+                                    <td>115</td>
+                                    <td>Harry Potter Tập 1</td>
+                                    <td>Thiếu nhi</td>
+                                    <td>80</td>
+                                    <td class="fw-bold text-danger">2</td>
+                                    <td><span class="badge bg-danger">Nguy cấp</span></td>
+                                </tr>
+                                <tr>
+                                    <td>120</td>
+                                    <td>Dế Mèn Phiêu Lưu Ký</td>
+                                    <td>Thiếu nhi</td>
+                                    <td>60</td>
+                                    <td class="fw-bold text-warning">9</td>
+                                    <td><span class="badge bg-warning text-dark">Sắp hết</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

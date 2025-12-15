@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Về Chúng Tôi - Cá Chép Bookstore</title>
+
+    <!-- Bootstrap 5 & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- CSS Riêng -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white">
+
+    <header class="header bg-white shadow-sm">
+        <div class="py-1 bg-light border-bottom">
+            <div class="container d-flex justify-content-end">
+                <small class="me-3">Hotline: <a href="tel:19001234" class="text-dark text-decoration-none fw-bold">1900 1234</a></small>
+                <small>Email: <a href="mailto:support@cachep.com" class="text-dark text-decoration-none fw-bold">support@cachep.com</a></small>
+            </div>
+        </div>
+
+        <nav class="main-nav navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.jpg" alt="Logo Cá Chép" style="height: 65px;">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Trang Chủ</a></li>
+                        
+                        <!-- MỚI: MENU DROPDOWN -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Danh Mục Sách
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-book me-2"></i>Sách Tiếng Việt</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-translate me-2"></i>Sách Ngoại Văn</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-emoji-smile me-2"></i>Truyện Tranh (Manga/Comic)</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-pen me-2"></i>Văn Phòng Phẩm</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-gift me-2"></i>Đồ Chơi & Quà Tặng</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="gioi-thieu.html">Giới Thiệu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="lien-he.html">Liên Hệ</a></li>
+                    </ul>
+
+                    <div class="d-flex align-items-center">
+                        <!-- MỚI: THANH TÌM KIẾM -->
+                        <form class="d-flex search-form me-3">
+                            <input class="form-control" type="search" placeholder="Tìm kiếm sách..." aria-label="Search">
+                            <button class="btn btn-search" type="button"><i class="bi bi-search"></i></button>
+                        </form>
+
+                        <a href="gio-hang.html" class="nav-link position-relative me-3">
+                            <i class="bi bi-cart3 fs-5"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                        </a>
+                        <a href="dang-nhap.html" class="nav-link"><i class="bi bi-person-circle fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- === NỘI DUNG CHÍNH === -->
+    <main>
+        <!-- Banner giới thiệu -->
+        <section class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-5 fw-bold mb-3" style="color: #00bfa5;">Cá Chép Bookstore</h1>
+                    <h4 class="text-secondary mb-4">Không gian văn hóa & tri thức hàng đầu</h4>
+                    <p class="lead text-muted">"Chúng tôi không chỉ bán sách, chúng tôi bán những giấc mơ và tri thức."</p>
+                    <p>Thành lập từ năm 2015, Nhà sách Cá Chép đã trở thành điểm đến thân thuộc của những người yêu sách. Với không gian được thiết kế nghệ thuật, hiện đại cùng hàng nghìn đầu sách chọn lọc kỹ càng, chúng tôi tự hào mang đến trải nghiệm mua sắm tuyệt vời nhất.</p>
+                </div>
+                <div class="col-lg-6">
+                    <img src="images/Cá chép baner.jpg" alt="Cá Chép Store" class="img-fluid rounded-3 shadow">
+                </div>
+            </div>
+        </section>
+
+        <!-- Giá trị cốt lõi (3 cột icon) -->
+        <section class="bg-light py-5 mt-5">
+            <div class="container text-center">
+                <h2 class="fw-bold mb-5 text-uppercase">Tại sao chọn Cá Chép?</h2>
+                <div class="row g-4">
+                    <!-- Cột 1: Sách -->
+                    <div class="col-md-4">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="card-body">
+                                
+                                <div class="fs-1 mb-3" style="color: #00bfa5;"><i class="bi bi-book-half"></i></div>
+                                <h4 class="fw-bold">Sách Thật - Chính Hãng</h4>
+                                <p class="text-muted">Cam kết 100% sách có bản quyền từ các nhà xuất bản lớn (Nhã Nam, Kim Đồng, Trẻ...). Hoàn tiền 200% nếu phát hiện sách giả.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cột 2: Giao hàng -->
+                    <div class="col-md-4">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="card-body">
+                                
+                                <div class="fs-1 mb-3" style="color: #00bfa5;"><i class="bi bi-truck"></i></div>
+                                <h4 class="fw-bold">Giao Hàng Hỏa Tốc</h4>
+                                <p class="text-muted">Đóng gói cẩn thận, bọc chống sốc. Giao hàng nội thành chỉ trong 2h, toàn quốc từ 2-3 ngày làm việc.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cột 3: Tận tâm -->
+                    <div class="col-md-4">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="card-body">
+                                
+                                <div class="fs-1 mb-3" style="color: #00bfa5;"><i class="bi bi-heart-fill"></i></div>
+                                <h4 class="fw-bold">Phục Vụ Tận Tâm</h4>
+                                <p class="text-muted">Đội ngũ nhân viên am hiểu về sách, sẵn sàng tư vấn giúp bạn tìm được cuốn sách phù hợp nhất với tâm hồn.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team -->
+        <section class="container py-5">
+            <div class="text-center mb-5">
+                <h3 class="fw-bold">Đội Ngũ Phát Triển</h3>
+                <p class="text-muted"> Người đứng sau đồ án website này ^^</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-3 text-center">
+                    <img src="images/mèo hét.jpg" alt="Member" class="rounded-circle mb-3 shadow-sm" style="width: 150px; height: 150px; object-fit: cover;">
+                    <h5 class="fw-bold">Đào Hậu Phương</h5>
+                    <p class="small text-primary">Founder / Developer</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER  -->
+    <footer class="bg-dark text-white text-center py-3 border-top mt-5">
+        <small class="d-block mb-1">CÔNG TY TNHH SÁCH & VĂN HÓA CÁ CHÉP</small>
+        <small class="text-white-50">&copy; 2024 Đào Hậu Phương.</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Sách: Nhà Giả Kim - Cá Chép Bookstore</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+    <!-- Header -->
+   <header class="header bg-white shadow-sm">
+        <div class="py-1 bg-light border-bottom">
+            <div class="container d-flex justify-content-end">
+                <small class="me-3">Hotline: <a href="tel:19001234" class="text-dark text-decoration-none fw-bold">1900 1234</a></small>
+                <small>Email: <a href="mailto:support@cachep.com" class="text-dark text-decoration-none fw-bold">support@cachep.com</a></small>
+            </div>
+        </div>
+
+        <nav class="main-nav navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.jpg" alt="Logo Cá Chép" style="height: 65px;">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Trang Chủ</a></li>
+                        
+                        <!-- MỚI: MENU DROPDOWN -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Danh Mục Sách
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-book me-2"></i>Sách Tiếng Việt</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-star me-2"></i>Sách Giới Hạn</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-translate me-2"></i>Sách Ngoại Văn</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-emoji-smile me-2"></i>Truyện Tranh (Manga/Comic)</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-pen me-2"></i>Văn Phòng Phẩm</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-gift me-2"></i>Đồ Chơi & Quà Tặng</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="gioi-thieu.html">Giới Thiệu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="lien-he.html">Liên Hệ</a></li>
+                    </ul>
+
+                    <div class="d-flex align-items-center">
+                        <!-- MỚI: THANH TÌM KIẾM -->
+                        <form class="d-flex search-form me-3">
+                            <input class="form-control" type="search" placeholder="Tìm kiếm sách..." aria-label="Search">
+                            <button class="btn btn-search" type="button"><i class="bi bi-search"></i></button>
+                        </form>
+
+                        <a href="gio-hang.html" class="nav-link position-relative me-3">
+                            <i class="bi bi-cart3 fs-5"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                        </a>
+                        <a href="dang-nhap.html" class="nav-link"><i class="bi bi-person-circle fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        <div class="bg-white p-4 rounded-3 shadow-sm">
+            
+            <nav class="mb-4" style="--bs-breadcrumb-divider: '>';">
+                <ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">TRANG CHỦ</a></li><li class="breadcrumb-item"><a href="san-pham.html">VĂN HỌC</a></li><li class="breadcrumb-item active" aria-current="page">NHÀ GIẢ KIM</li></ol>
+            </nav>
+
+            <div class="row">
+                <!-- Cột Ảnh Sản phẩm -->
+                <div class="col-lg-5">
+                    <div class="row d-flex">
+                        <div class="col-2"><div class="product-thumbnails-vertical"><img src="images/nhagk-1.jpg" class="img-thumbnail mb-2 active" alt="Thumb 1"><img src="images/nhagk-2.jpg" class="img-thumbnail mb-2" alt="Thumb 2"><img src="images/nhagk-3.jpg" class="img-thumbnail" alt="Thumb 3"></div></div>
+                        <div class="col-10"><div class="product-image-large text-center border rounded-3 overflow-hidden position-relative h-100"><img src="images/nhagk-1.jpg" id="mainProductImage" class="img-fluid h-100" style="object-fit: cover;"></div></div>
+                    </div>
+                </div>
+
+                <!-- Cột Thông tin chi tiết -->
+                <div class="col-lg-7">
+                    <h1 class="product-detail-title h2 fw-bolder">NHÀ GIẢ KIM</h1>
+                    <div class="product-meta d-flex gap-4 text-muted small mb-3"><span>Nhà cung cấp: <a href="#" class="link-primary">Nhã Nam</a></span><span>Loại bìa: <a href="#" class="link-primary">Bìa Mềm</a></span><span>Mã SP: 8935235231707</span></div>
+                    <div class="product-price-box mb-3"><span class="current-price">75.000₫</span><span class="original-price">99.000₫</span><small class="text-muted">(Bạn đã tiết kiệm được 24.000₫)</small></div>
+                    <div class="promo-box my-4"><h6 class="fw-bold">Khuyến mãi & Ưu đãi tại CÁ CHÉP</h6><ul><li><b>Freeship</b> TP.HCM cho đơn hàng <b>từ 250.000 đồng</b></li><li><b>Freeship</b> tại các tỉnh thành ngoài TP.HCM cho đơn hàng <b>từ 350.000 đồng</b></li></ul></div>
+                    <div class="mb-4 d-flex align-items-center"><label class="form-label fw-bold me-3 mb-0">Số lượng:</label><div class="input-group" style="width: 120px;"><button class="btn btn-outline-secondary" type="button">-</button><input type="text" class="form-control text-center fw-bold" value="1"><button class="btn btn-outline-secondary" type="button">+</button></div></div>
+                    <div class="d-flex gap-2"><button class="btn btn-main-action flex-grow-1"><i class="bi bi-cart-plus me-2"></i>THÊM VÀO GIỎ</button><button class="btn btn-main-action flex-grow-1">MUA NGAY</button></div>
+                    <div class="hotline-box mt-3 text-center">Gọi đặt mua <a href="tel:19001234">1900 1234</a> (Thứ 2 - Thứ 6 | 08:00 - 17:00)</div>
+                </div>
+            </div>
+
+            <!-- === SỬA Ở ĐÂY: MÔ TẢ & SẢN PHẨM LIÊN QUAN (LAYOUT MỚI) === -->
+            <div class="row mt-5 pt-4">
+                <!-- CỘT TRÁI: GỘP CHUNG THÔNG TIN VÀ MÔ TẢ -->
+                <div class="col-lg-8">
+                    <div class="product-description">
+                        <h4 class="fw-bold border-bottom pb-2 mb-3 text-uppercase">Thông Tin Chi Tiết</h4>
+                        <table class="table table-striped table-bordered mb-5">
+                            <tbody>
+                                <tr><th scope="row" class="w-25">Mã hàng</th><td>8935235231707</td></tr>
+                                <tr><th scope="row">Nhà xuất bản</th><td>NXB Văn Học</td></tr>
+                                <tr><th scope="row">Tác giả</th><td>Paulo Coelho</td></tr>
+                                <tr><th scope="row">Năm xuất bản</th><td>2020</td></tr>
+                                <tr><th scope="row">Số trang</th><td>228</td></tr>
+                            </tbody>
+                        </table>
+
+                        <h4 class="fw-bold border-bottom pb-2 mb-3 text-uppercase">Mô Tả Sản Phẩm</h4>
+                        <p>Tác phẩm Nhà giả kim của Paulo Coelho như một câu chuyện cổ tích giản dị, giàu chất thơ, lấp lánh những chi tiết tượng trưng và thấm đẫm những thông điệp huyền bí vượt thời gian. Cuốn sách là một trong những tác phẩm bán chạy nhất chỉ sau Kinh Thánh và đã làm thay đổi cuộc đời của rất nhiều người...</p>
+                    </div>
+                </div>
+
+                <!-- CỘT PHẢI: SẢN PHẨM LIÊN QUAN (THÊM 2 SẢN PHẨM) -->
+                <aside class="col-lg-4">
+                     <h5 class="fw-bold text-uppercase mb-4">Sản phẩm liên quan</h5>
+                     <div class="related-product-item d-flex mb-3"><a href="#" class="flex-shrink-0"><img src="images/Jahir.jpg" alt="Related"></a><div class="ms-3"><h6 class="related-title"><a href="#">Zahir</a></h6><div class="price">88,000₫ <del>98,000₫</del></div></div></div>
+                     <div class="related-product-item d-flex mb-3"><a href="#" class="flex-shrink-0"><img src="images/chuyenbaydem.jpg" alt="Related"></a><div class="ms-3"><h6 class="related-title"><a href="#">Chuyến Bay Đêm</a></h6><div class="price">65,000₫ <del>75,000₫</del></div></div></div>
+                     <div class="related-product-item d-flex mb-3"><a href="#" class="flex-shrink-0"><img src="images/nhà thờ.jpg" alt="Related"></a><div class="ms-3"><h6 class="related-title"><a href="#">Nhà Thờ Đức Bà Paris</a></h6><div class="price">102,000₫ <del>112,000₫</del></div></div></div>
+                     <div class="related-product-item d-flex mb-3"><a href="#" class="flex-shrink-0"><img src="images/Brida.jpg" alt="Related"></a><div class="ms-3"><h6 class="related-title"><a href="#">Brida (Tái bản 2018)</a></h6><div class="price">89,000₫ <del>99,000₫</del></div></div></div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-light pt-5 border-top">
+        <div class="container">
+            <div class="row pb-4 border-bottom text-center"><div class="col-md-3 col-6 mb-3"><div class="fs-1 text-primary mb-2"><i class="bi bi-star"></i></div><h6 class="fw-bold text-uppercase">Dịch vụ tận tâm</h6></div><div class="col-md-3 col-6 mb-3"><div class="fs-1 text-primary mb-2"><i class="bi bi-book"></i></div><h6 class="fw-bold text-uppercase">Sách chính hãng</h6></div><div class="col-md-3 col-6 mb-3"><div class="fs-1 text-primary mb-2"><i class="bi bi-truck"></i></div><h6 class="fw-bold text-uppercase">Giao hàng chu đáo</h6></div><div class="col-md-3 col-6 mb-3"><div class="fs-1 text-primary mb-2"><i class="bi bi-tag"></i></div><h6 class="fw-bold text-uppercase">Giá cả hợp lý</h6></div></div>
+            <div class="row py-5"><div class="col-md-4 mb-4"><h6 class="fw-bold text-uppercase mb-3">Liên Hệ Nhanh</h6><ul class="list-unstyled text-muted footer-link-list"><li class="mb-2"><i class="bi bi-geo-alt me-2"></i>123 Đường Sách, Q.1, TP.HCM</li><li class="mb-2"><i class="bi bi-telephone me-2"></i><a href="#" class="text-decoration-none text-muted">1900 1234</a></li><li class="mb-2"><i class="bi bi-envelope me-2"></i>support@cachep.vn</li><li class="mt-3"><a href="#" class="fs-4 me-3 text-secondary"><i class="bi bi-facebook"></i></a><a href="#" class="fs-4 me-3 text-secondary"><i class="bi bi-youtube"></i></a><a href="#" class="fs-4 text-secondary"><i class="bi bi-tiktok"></i></a></li></ul></div><div class="col-md-3 mb-4"><h6 class="fw-bold text-uppercase mb-3">Danh Mục Sách</h6><ul class="list-unstyled footer-link-list"><li class="mb-2"><a href="#" class="text-decoration-none text-muted">Sách Văn Học</a></li><li class="mb-2"><a href="#" class="text-decoration-none text-muted">Sách Thiếu Nhi</a></li><li class="mb-2"><a href="#" class="text-decoration-none text-muted">Sách Kinh Tế</a></li><li class="mb-2"><a href="#" class="text-decoration-none text-muted">Sách Ngoại Văn</a></li><li class="mb-2"><a href="#" class="text-decoration-none text-muted">Dụng Cụ Học Sinh</a></li><li class="mb-2"><a href="#" class="text-decoration-none text-muted">Gợi Ý Cho Bạn</a></li></ul></div><div class="col-md-3 mb-4"><h6 class="fw-bold text-uppercase mb-3">Hỗ Trợ Khách Hàng</h6><ul class="list-unstyled footer-link-list"><li class="mb-2"><a href="#" class="text-decoration-none text-muted">Chính sách bảo mật</a></li><li class="mb-2"><a href="#" class="text-decoration-none text-muted">Chính sách đổi trả</a></li><li class="mb-2"><a href="#" class="text-decoration-none text-muted">Hướng dẫn mua hàng</a></li><li class="mb-2"><a href="#" class="text-decoration-none text-muted">Phương thức vận chuyển</a></li><li class="mb-2"><a href="#" class="text-decoration-none text-muted">Phương thức thanh toán</a></li></ul></div><div class="col-md-2 mb-4"><h6 class="fw-bold text-uppercase mb-3">Chứng nhận</h6><img src="images/BoCT.png" alt="Bộ Công Thương" width="160"></div></div>
+        </div>
+        <div class="bg-dark text-white text-center py-3"><small class="d-block mb-1">CÔNG TY TNHH SÁCH & VĂN HÓA CÁ CHÉP</small><small class="text-white-50">&copy; 2024 Đào Hậu Phương .</small></div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script> 
+</body>
+</html>

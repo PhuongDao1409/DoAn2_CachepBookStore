@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cá Chép Bookstore - Trang Chủ</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- CSS Riêng -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+   <header class="header bg-white shadow-sm">
+        <div class="py-1 bg-light border-bottom">
+            <div class="container d-flex justify-content-end">
+                <small class="me-3">Hotline: <a href="tel:19001234" class="text-dark text-decoration-none fw-bold">1900 1234</a></small>
+                <small>Email: <a href="mailto:support@cachep.com" class="text-dark text-decoration-none fw-bold">support@cachep.com</a></small>
+            </div>
+        </div>
+
+        <nav class="main-nav navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.jpg" alt="Logo Cá Chép" style="height: 65px;">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Trang Chủ</a></li>
+                        
+                        <!-- MỚI: MENU DROPDOWN -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Danh Mục Sách
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-book me-2"></i>Sách Tiếng Việt</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-translate me-2"></i>Sách Ngoại Văn</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-emoji-smile me-2"></i>Truyện Tranh (Manga/Comic)</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-pen me-2"></i>Văn Phòng Phẩm</a></li>
+                                <li><a class="dropdown-item" href="san-pham.html"><i class="bi bi-gift me-2"></i>Đồ Chơi & Quà Tặng</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="gioi-thieu.html">Giới Thiệu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="lien-he.html">Liên Hệ</a></li>
+                    </ul>
+
+                    <div class="d-flex align-items-center">
+                        <!-- MỚI: THANH TÌM KIẾM -->
+                        <form class="d-flex search-form me-3">
+                            <input class="form-control" type="search" placeholder="Tìm kiếm sách..." aria-label="Search">
+                            <button class="btn btn-search" type="button"><i class="bi bi-search"></i></button>
+                        </form>
+
+                        <a href="gio-hang.html" class="nav-link position-relative me-3">
+                            <i class="bi bi-cart3 fs-5"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                        </a>
+                        <a href="dang-nhap.html" class="nav-link"><i class="bi bi-person-circle fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- === SLIDESHOW === -->
+        <section id="hero-carousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active"><img src="images/banner1.jpg" class="d-block w-100" alt="Banner 1"></div>
+                <div class="carousel-item"><img src="images/banner2.jpg" class="d-block w-100" alt="Banner 2"></div>
+                <div class="carousel-item"><img src="images/banner3.jpg" class="d-block w-100" alt="Banner 3"></div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#hero-carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#hero-carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </section>
+
+       <!-- === KHỐI 3 CỘT (Cần xử lý JS) === -->
+       <section class="promo-banners container my-5">
+            <div class="row g-4 align-items-stretch">
+                
+                <!-- CỘT 1: TRÁI -->
+                <div class="col-lg-4">
+                    <div class="promo-card h-100">
+                        <a href="#"><img src="images/promo1.png" alt="Left" class="img-fluid rounded promo-side-img"></a>
+                    </div>
+                </div>
+
+                <!-- CỘT 2: GIỮA (Dùng ID content-to-measure làm chuẩn) -->
+                <div class="col-lg-4" id="middle-banner-col">
+                    <div class="row g-4" id="content-to-measure">
+                        <div class="col-6"><div class="promo-card"><a href="#"><img src="images/promo2.png" class="img-fluid rounded"></a></div></div>
+                        <div class="col-6"><div class="promo-card"><a href="#"><img src="images/promo3.png" class="img-fluid rounded"></a></div></div>
+                        <div class="col-6"><div class="promo-card"><a href="#"><img src="images/promo4.png" class="img-fluid rounded"></a></div></div>
+                        <div class="col-6"><div class="promo-card"><a href="#"><img src="images/promo5.png" class="img-fluid rounded"></a></div></div>
+                    </div>
+                </div>
+                
+                <!-- CỘT 3: PHẢI -->
+                <div class="col-lg-4">
+                     <div class="promo-card h-100">
+                        <a href="#"><img src="images/promo6.jpg" alt="Right" class="img-fluid rounded promo-side-img"></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+<!-- ======================= SÁCH MỚI PHÁT HÀNH (Đã thêm nhãn -10%) ======================= -->
+        <section class="products-section container my-5">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="h3">Sách Mới Phát Hành</h2>
+                <a href="san-pham.html" class="btn btn-outline-primary">Xem tất cả</a>
+            </div>
+            
+            <div class="row row-cols-2 row-cols-md-4 row-cols-lg-5 g-4">
+                
+                <!-- Sản phẩm 1: Nhà Giả Kim -->
+                <div class="col">
+                    <!-- Thêm position-relative để đặt nhãn -->
+                    <div class="card product-card h-100 position-relative">
+                        <!-- NHÃN GIẢM GIÁ -->
+                        <div class="discount-badge">-10%</div>
+                        
+                        <a href="chi-tiet-san-pham.html"><img src="https://cdn0.fahasa.com/media/catalog/product/i/m/image_195509_1_36793.jpg" class="card-img-top" alt="Book"></a>
+                        <div class="card-body pb-0">
+                            <h5 class="card-title product-title"><a href="chi-tiet-san-pham.html" class="text-dark text-decoration-none">Nhà Giả Kim</a></h5>
+                            <p class="card-text text-muted">Paulo Coelho</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price fw-bold text-danger">75.000₫</span>
+                                <a href="#" class="btn btn-primary btn-sm"><i class="bi bi-cart-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sản phẩm 2: Cây Cam Ngọt -->
+                <div class="col">
+                    <div class="card product-card h-100 position-relative">
+                        <!-- NHÃN GIẢM GIÁ -->
+                        <div class="discount-badge">-10%</div>
+
+                        <a href="chi-tiet-cay-cam-ngot.html"><img src="images/caycam.jpg" class="card-img-top" alt="Book"></a>
+                        <div class="card-body pb-0">
+                            <h5 class="card-title product-title"><a href="chi-tiet-san-pham.html" class="text-dark text-decoration-none">Cây Cam Ngọt Của Tôi</a></h5>
+                            <p class="card-text text-muted">José Mauro de Vasconcelos</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price fw-bold text-danger">86.000₫</span>
+                                <a href="#" class="btn btn-primary btn-sm"><i class="bi bi-cart-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sản phẩm 3: Mèo Yêu Dấu -->
+                <div class="col">
+                    <div class="card product-card h-100 position-relative">
+                        <!-- NHÃN GIẢM GIÁ -->
+                        <div class="discount-badge">-10%</div>
+
+                        <a href="chi-tiet-meo.html"><img src="images/meo.jpg" class="card-img-top" alt="Book"></a>
+                        <div class="card-body pb-0">
+                            <h5 class="card-title product-title"><a href="chi-tiet-san-pham.html" class="text-dark text-decoration-none">Hành Trình Của Mèo Yêu Dấu</a></h5>
+                            <p class="card-text text-muted">Arikawa Hiro</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price fw-bold text-danger">91.000₫</span>
+                                <a href="#" class="btn btn-primary btn-sm"><i class="bi bi-cart-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sản phẩm 4: Tuổi Trẻ Đáng Giá -->
+                <div class="col">
+                    <div class="card product-card h-100 position-relative">
+                        <!-- NHÃN GIẢM GIÁ -->
+                        <div class="discount-badge">-10%</div>
+
+                        <a href="chi-tiet-san-pham.html"><img src="images/tuoitre_1.jpg" class="card-img-top" alt="Book"></a>
+                        <div class="card-body pb-0">
+                            <h5 class="card-title product-title"><a href="chi-tiet-san-pham.html" class="text-dark text-decoration-none">Tuổi Trẻ Đáng Giá Bao Nhiêu?</a></h5>
+                            <p class="card-text text-muted">Rosie Nguyễn</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price fw-bold text-danger">64.000₫</span>
+                                <a href="#" class="btn btn-primary btn-sm"><i class="bi bi-cart-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sản phẩm 5: Đắc Nhân Tâm -->
+                <div class="col">
+                    <div class="card product-card h-100 position-relative">
+                        <!-- NHÃN GIẢM GIÁ -->
+                        <div class="discount-badge">-10%</div>
+
+                        <a href="chi-tiet-san-pham.html"><img src="images/đắc.jpg" class="card-img-top" alt="Book"></a>
+                        <div class="card-body pb-0">
+                            <h5 class="card-title product-title"><a href="chi-tiet-san-pham.html" class="text-dark text-decoration-none">Đắc Nhân Tâm</a></h5>
+                            <p class="card-text text-muted">Dale Carnegie</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price fw-bold text-danger">56.000₫</span>
+                                <a href="#" class="btn btn-primary btn-sm"><i class="bi bi-cart-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- === KHỐI SÁCH BÁN CHẠY (Full) === -->
+        <!-- ======================= SÁCH BÁN CHẠY (Đã thêm nhãn -15%) ======================= -->
+        <section class="products-section container my-5">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="h3">Sách Bán Chạy</h2>
+                <a href="san-pham.html" class="btn btn-outline-primary">Xem tất cả</a>
+            </div>
+            
+            <!-- Grid sản phẩm -->
+            <div class="row row-cols-2 row-cols-md-4 row-cols-lg-5 g-4">
+                
+                <!-- Sản phẩm 1: Tâm Lý Học Về Tiền -->
+                <div class="col">
+                    <!-- Thêm position-relative -->
+                    <div class="card product-card h-100 position-relative">
+                        <!-- Tem giảm giá -->
+                        <div class="discount-badge">-15%</div>
+
+                        <a href="chi-tiet-san-pham.html">
+                            <img src="images/tamlytien_1.jpg" class="card-img-top" alt="Tâm Lý Học Về Tiền">
+                        </a>
+                        <div class="card-body pb-0">
+                            <h5 class="card-title product-title"><a href="chi-tiet-san-pham.html" class="text-dark text-decoration-none">Tâm Lý Học Về Tiền</a></h5>
+                            <p class="card-text text-muted">Morgan Housel</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price fw-bold text-danger">119.000₫</span>
+                                <a href="#" class="btn btn-primary btn-sm"><i class="bi bi-cart-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sản phẩm 2: Muôn Kiếp Nhân Sinh -->
+                <div class="col">
+                    <div class="card product-card h-100 position-relative">
+                        <div class="discount-badge">-15%</div>
+                        <a href="chi-tiet-san-pham.html">
+                            <img src="https://cdn0.fahasa.com/media/catalog/product/i/m/image_186355.jpg" class="card-img-top" alt="Muôn Kiếp Nhân Sinh">
+                        </a>
+                        <div class="card-body pb-0">
+                            <h5 class="card-title product-title"><a href="chi-tiet-san-pham.html" class="text-dark text-decoration-none">Muôn Kiếp Nhân Sinh</a></h5>
+                            <p class="card-text text-muted">Nguyên Phong</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price fw-bold text-danger">135.000₫</span>
+                                <a href="#" class="btn btn-primary btn-sm"><i class="bi bi-cart-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sản phẩm 3: Thế Giới Nhỏ Đi -->
+                <div class="col">
+                    <div class="card product-card h-100 position-relative">
+                        <div class="discount-badge">-15%</div>
+                        <a href="chi-tiet-san-pham.html">
+                            <img src="images/hoavang.jpg" class="card-img-top" alt="Tôi thấy hoa vàng">
+                        </a>
+                        <div class="card-body pb-0">
+                            <h5 class="card-title product-title"><a href="chi-tiet-san-pham.html" class="text-dark text-decoration-none">Tôi Thấy Hoa Vàng Trên Cỏ Xanh (Tái Bản 2023)</a></h5>
+                            <p class="card-text text-muted">Nguyễn Nhật Ánh</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price fw-bold text-danger">127.000₫</span>
+                                <a href="#" class="btn btn-primary btn-sm"><i class="bi bi-cart-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sản phẩm 4: Nhà Giả Kim -->
+                <div class="col">
+                    <div class="card product-card h-100 position-relative">
+                        <div class="discount-badge">-15%</div>
+                        <a href="chi-tiet-san-pham.html">
+                            <img src="https://cdn0.fahasa.com/media/catalog/product/i/m/image_195509_1_36793.jpg" class="card-img-top" alt="Nhà Giả Kim">
+                        </a>
+                        <div class="card-body pb-0">
+                            <h5 class="card-title product-title"><a href="chi-tiet-san-pham.html" class="text-dark text-decoration-none">Nhà Giả Kim (Tái bản 2020)</a></h5>
+                            <p class="card-text text-muted">Paulo Coelho</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price fw-bold text-danger">75.000₫</span>
+                                <a href="#" class="btn btn-primary btn-sm"><i class="bi bi-cart-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sản phẩm 5: Cây Cam Ngọt -->
+                <div class="col">
+                    <div class="card product-card h-100 position-relative">
+                        <div class="discount-badge">-15%</div>
+                        <a href="chi-tiet-san-pham.html">
+                            <img src="images/caycam.jpg" class="card-img-top" alt="Cây Cam Ngọt Của Tôi">
+                        </a>
+                        <div class="card-body pb-0">
+                            <h5 class="card-title product-title"><a href="chi-tiet-san-pham.html" class="text-dark text-decoration-none">Cây Cam Ngọt Của Tôi</a></h5>
+                            <p class="card-text text-muted">José Mauro de Vasconcelos</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price fw-bold text-danger">86.000₫</span>
+                                <a href="#" class="btn btn-primary btn-sm"><i class="bi bi-cart-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ======================= 1. BANNER NGANG TO (COMBO GIÁ HỜI) ======================= -->
+        <section class="container my-4">
+            <div class="w-100">
+                <a href="#">
+                    <!-- Thay link ảnh Banner dài của bạn vào đây -->
+                    <img src="images/banner combo.png" alt="Combo Sách Giá Hời" class="w-100 rounded" style="width: 100%;">
+                </a>
+            </div>
+        </section>
+
+        <!-- ======================= 2. DANH SÁCH COMBO & KHUYẾN MÃI ======================= -->
+        <section class="products-section container my-5">
+            <!-- Dòng chữ Xem tất cả nằm bên phải -->
+            <div class="d-flex justify-content-end mb-3">
+                <a href="san-pham.html" class="text-decoration-none text-secondary">Xem tất cả <i class="bi bi-chevron-right"></i></a>
+            </div>
+            
+            <div class="row row-cols-2 row-cols-md-4 row-cols-lg-5 g-4">
+                
+                <!-- CỘT 1: ẢNH QUẢNG CÁO DỌC (ƯU ĐÃI HẤP DẪN) -->
+                <div class="col">
+                    <div class="h-100 rounded overflow-hidden">
+                        <a href="#">
+                             <!-- Thay link ảnh 'Ưu đãi hấp dẫn' vào đây -->
+                            <img src="images/uu dai hap dan.png" alt="Ưu đãi hấp dẫn" class="w-100 h-100" style="object-fit: cover;">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- CỘT 2: SẢN PHẨM CÓ GIẢM GIÁ TRÒN -->
+                <div class="col">
+                    <div class="card product-card h-100 position-relative">
+                        <!-- Nhãn giảm giá tròn -->
+                        <div class="discount-badge">-20%</div>
+                        
+                        <a href="chi-tiet-san-pham.html"><img src="images/10vancauhoi.jpg" class="card-img-top" alt="Sách"></a>
+                        <div class="card-body text-center pb-0">
+                             <!-- Tên sách viết hoa giống ảnh -->
+                            <h5 class="card-title product-title text-uppercase" style="font-size: 0.8rem;">MƯỜI VẠN CÂU HỎI VÌ SAO - BỘ MỚI</h5>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0 text-center">
+                            <span class="product-price fw-bold text-danger">50.000₫</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CỘT 3 -->
+                <div class="col">
+                    <div class="card product-card h-100 position-relative">
+                        <div class="discount-badge">-20%</div>
+                        <a href="chi-tiet-san-pham.html"><img src="images/bachkhoa.jpg" class="card-img-top" alt="Sách"></a>
+                        <div class="card-body text-center pb-0">
+                            <h5 class="card-title product-title text-uppercase" style="font-size: 0.8rem;">BÁCH KHOA CHO TRẺ EM (CUỐN LẺ)</h5>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0 text-center">
+                            <span class="product-price fw-bold text-danger">150.000₫</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CỘT 4 -->
+                <div class="col">
+                    <div class="card product-card h-100 position-relative">
+                        <!-- Giảm sâu 40% -->
+                        <div class="discount-badge bg-primary">-40%</div> <!-- bg-primary để đổi màu nếu muốn -->
+                        <a href="chi-tiet-san-pham.html"><img src="images/xuxothu.jpg" class="card-img-top" alt="Sách"></a>
+                        <div class="card-body text-center pb-0">
+                            <h5 class="card-title product-title text-uppercase" style="font-size: 0.8rem;">BỘ SÁCH XỨ SỞ MUÔN THÚ (4 TẬP)</h5>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0 text-center">
+                            <span class="product-price fw-bold text-danger">190.000₫</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CỘT 5 -->
+                <div class="col">
+                    <div class="card product-card h-100 position-relative">
+                        <div class="discount-badge">-20%</div>
+                        <a href="chi-tiet-san-pham.html"><img src="images/hoasi.jpg" class="card-img-top" alt="Sách"></a>
+                        <div class="card-body text-center pb-0">
+                            <h5 class="card-title product-title text-uppercase" style="font-size: 0.8rem;">BỘ BÉ LÀM HỌA SĨ CHO BÉ TỪ 3-6 TUỔI</h5>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0 pt-0 text-center">
+                            <span class="product-price fw-bold text-danger">90.000₫</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+   <!-- ======================= ĐỐI TÁC PHÁT HÀNH (GIAO DIỆN NỀN MÀU NỔI BẬT) ======================= -->
+        <section class="partner-area py-5 mt-5">
+            <div class="container">
+                <!-- Dòng tiêu đề -->
+                <h4 class="fw-bold mb-4 text-uppercase border-start border-4 border-primary ps-3">Nhà Phát Hành Hàng Đầu</h4>
+
+                <!-- Grid Logo (Lưới viền bao quanh) -->
+                <div class="row g-0 border rounded overflow-hidden shadow-sm">
+                    
+                    <!-- Logo 1: ĐÔNG A -->
+                    <div class="col-4 col-md-2 p-3 partner-item d-flex align-items-center justify-content-center">
+                        <img src="images/logo dongA.jpg" alt="Đông A" class="img-fluid" style="max-height: 50px;">
+                    </div>
+
+                    <!-- Logo 2: NHÃ NAM -->
+                    <div class="col-4 col-md-2 p-3 partner-item d-flex align-items-center justify-content-center">
+                        <img src="images/logo nha nam.jpg" alt="Nhã Nam" class="img-fluid" style="max-height: 50px;">
+                    </div>
+
+                    <!-- Logo 3: KIM ĐỒNG -->
+                    <div class="col-4 col-md-2 p-3 partner-item d-flex align-items-center justify-content-center">
+                        <img src="images/logo kim dong.jpg" alt="Kim Đồng" class="img-fluid" style="max-height: 50px;">
+                    </div>
+
+                    <!-- Logo 4: NXB TRẺ -->
+                    <div class="col-4 col-md-2 p-3 partner-item d-flex align-items-center justify-content-center">
+                        <img src="images/logo tre.png" alt="NXB Trẻ" class="img-fluid" style="max-height: 50px;">
+                    </div>
+
+                    <!-- Logo 5: ALPHA BOOKS -->
+                    <div class="col-4 col-md-2 p-3 partner-item d-flex align-items-center justify-content-center">
+                        <img src="images/logo anplabook.webp" alt="Alpha Books" class="img-fluid" style="max-height: 45px;">
+                    </div>
+
+                    <!-- Logo 6: FIRST NEWS -->
+                    <div class="col-4 col-md-2 p-3 partner-item d-flex align-items-center justify-content-center">
+                        <img src="images/logo FN.png" alt="First News" class="img-fluid" style="max-height: 45px;">
+                    </div>
+
+                    <!-- HÀNG 2 -->
+
+                    <!-- Logo 7: HUY HOANG -->
+                    <div class="col-4 col-md-2 p-3 partner-item d-flex align-items-center justify-content-center">
+                        <img src="images/logo Huy Hoang.jpg" alt="Huy Hoàng" class="img-fluid" style="max-height: 50px;">
+                    </div>
+
+                    <!-- Logo 8: THÁI HÀ -->
+                    <div class="col-4 col-md-2 p-3 partner-item d-flex align-items-center justify-content-center">
+                        <img src="images/logo thai ha.jpg" alt="Thái Hà" class="img-fluid" style="max-height: 50px;">
+                    </div>
+
+                    <!-- Logo 9: 1980 BOOKS -->
+                    <div class="col-4 col-md-2 p-3 partner-item d-flex align-items-center justify-content-center">
+                        <img src="images/logo1980.png" alt="1980 Books" class="img-fluid" style="max-height: 50px;">
+                    </div>
+
+                    <!-- Logo 10: RIO BOOK -->
+                    <div class="col-4 col-md-2 p-3 partner-item d-flex align-items-center justify-content-center">
+                        <img src="images/logo Rio.png" alt="Rio Book" class="img-fluid" style="max-height: 45px;">
+                    </div>
+
+                    <!-- Logo 11: ZEN BOOKS -->
+                    <div class="col-4 col-md-2 p-3 partner-item d-flex align-items-center justify-content-center">
+                        <img src="images/Logo zenbook.png" alt="Zen Books" class="img-fluid" style="max-height: 45px;">
+                    </div>
+                     
+                     <!-- Logo 12: DINH TI -->
+                     <div class="col-4 col-md-2 p-3 partner-item d-flex align-items-center justify-content-center">
+                        <img src="images/logo dinh ti.png" alt="Đinh Tị" class="img-fluid" style="max-height: 45px;">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+<footer class="footer bg-light pt-5 border-top">
+        <div class="container">
+            <!-- 1. Dải Dịch vụ (Top Footer) -->
+            <div class="row pb-4 border-bottom text-center">
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="fs-1 text-primary mb-2"><i class="bi bi-star"></i></div>
+                    <h6 class="fw-bold text-uppercase">Dịch vụ tận tâm</h6>
+                </div>
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="fs-1 text-primary mb-2"><i class="bi bi-book"></i></div>
+                    <h6 class="fw-bold text-uppercase">Sách chính hãng</h6>
+                </div>
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="fs-1 text-primary mb-2"><i class="bi bi-truck"></i></div>
+                    <h6 class="fw-bold text-uppercase">Giao hàng chu đáo</h6>
+                </div>
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="fs-1 text-primary mb-2"><i class="bi bi-tag"></i></div>
+                    <h6 class="fw-bold text-uppercase">Giá cả hợp lý</h6>
+                </div>
+            </div>
+
+            <!-- 2. Các Cột Liên Kết (Main Footer) -->
+            <div class="row py-5">
+                <!-- Cột 1: Thông tin liên hệ -->
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold text-uppercase mb-3">Liên Hệ Nhanh</h6>
+                    <ul class="list-unstyled text-muted footer-link-list">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>123 Đường Sách, Q.1, TP.HCM</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i><a href="#" class="text-decoration-none text-muted">1900 1234</a></li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i>support@cachep.vn</li>
+                        <li class="mt-3">
+                             <!-- Icon mạng xã hội -->
+                            <a href="#" class="fs-4 me-3 text-secondary"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="fs-4 me-3 text-secondary"><i class="bi bi-youtube"></i></a>
+                            <a href="#" class="fs-4 text-secondary"><i class="bi bi-tiktok"></i></a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Cột 2: Các Bộ Sưu Tập -->
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold text-uppercase mb-3">Danh Mục Sách</h6>
+                    <ul class="list-unstyled footer-link-list">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Sách Văn Học</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Sách Thiếu Nhi</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Sách Kinh Tế</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Sách Ngoại Văn</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Dụng Cụ Học Sinh</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Gợi Ý Cho Bạn</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 3: Hỗ Trợ Khách Hàng -->
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold text-uppercase mb-3">Hỗ Trợ Khách Hàng</h6>
+                    <ul class="list-unstyled footer-link-list">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Chính sách bảo mật</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Chính sách đổi trả</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Hướng dẫn mua hàng</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Phương thức vận chuyển</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Phương thức thanh toán</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 4: Logo BCT (Để cho giống ảnh) -->
+                <div class="col-md-2 mb-4">
+                     <h6 class="fw-bold text-uppercase mb-3">Chứng nhận</h6>
+                     <!-- Huy hiệu Bộ Công Thương (Ảnh online) -->
+                     <img src="images/BoCT.png" alt="Bộ Công Thương" width="160">
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. Bản quyền (Copyright) -->
+        <div class="bg-dark text-white text-center py-3">
+            <small class="d-block mb-1">CÔNG TY TNHH SÁCH & VĂN HÓA CÁ CHÉP</small>
+            <small class="text-white-50">&copy; 2024  Đào Hậu Phương .</small>
+        </div>
+    </footer>
+
+    <!-- Javascript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- QUAN TRỌNG: FILE MAIN.JS RIÊNG CỦA BẠN -->
+    <!-- Tạo file main.js trong thư mục js và copy code bên dưới vào -->
+    <script src="js/main.js"></script> 
+
+</body>
+</html>

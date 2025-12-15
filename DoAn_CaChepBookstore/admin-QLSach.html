@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Sách - Admin Cá Chép</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- CSS Admin -->
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="text-center mb-4">
+            <h4 class="fw-bold text-uppercase" style="color: var(--main-teal);">Admin Cá Chép</h4>
+            <small class="text-muted">Xin chào, Admin</small>
+        </div>
+        <a href="admin-dashboard.html" class="nav-link"><i class="bi bi-speedometer2"></i> Tổng Quan</a>
+        <a href="admin-QLSach.html" class="nav-link active"><i class="bi bi-book"></i> Quản Lý Sách</a>
+        <a href="admin-QL_DHB.html" class="nav-link"><i class="bi bi-cart-check"></i> Đơn Bán Hàng</a>
+        <a href="admin-QL_DHN.html" class="nav-link"><i class="bi bi-box-seam"></i> Đơn Nhập Hàng</a>
+        <a href="admin-QLKhachang.html" class="nav-link"><i class="bi bi-people"></i> Khách Hàng</a>
+        <a href="admin-QLNV.html" class="nav-link"><i class="bi bi-person-badge"></i> Nhân Viên</a>
+        <a href="admin-QLTaiKhoan.html" class="nav-link"><i class="bi bi-shield-lock"></i> Tài Khoản</a>
+        <a href="admin-baocaoTK.html" class="nav-link"><i class="bi bi-bar-chart"></i> Báo Cáo</a>
+        <a href="index.html" class="mt-5 text-danger"><i class="bi bi-box-arrow-left"></i> Đăng Xuất</a>
+    </div>
+
+    <!-- NỘI DUNG CHÍNH -->
+    <div class="main-content">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h3 class="fw-bold">Danh Sách Sản Phẩm</h3>
+            <!-- Nút mở Modal Thêm mới -->
+            <button class="btn btn-teal" onclick="openModal()"><i class="bi bi-plus-lg me-2"></i>Thêm Sách Mới</button>
+        </div>
+
+        <!-- BẢNG DỮ LIỆU -->
+        <div class="card border-0 shadow-sm">
+            <div class="card-body p-0">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th>ID</th>
+                            <th>Hình ảnh</th>
+                            <th>Tên sách</th>
+                            <th>Giá bán</th>
+                            <th>Danh mục</th>
+                            <th>Tồn kho</th>
+                            <th>Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <!-- Dữ liệu sẽ được JS đổ vào đây -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL (FORM THÊM/SỬA) -->
+    <div class="modal fade" id="bookModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Thêm Sách Mới</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="bookId"> <!-- Dùng để lưu ID khi sửa -->
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Tên sách</label>
+                        <input type="text" class="form-control" id="bookName" placeholder="Nhập tên sách">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Giá bán (VNĐ)</label>
+                        <input type="number" class="form-control" id="bookPrice" placeholder="VD: 75000">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Danh mục</label>
+                        <select class="form-select" id="bookCategory">
+                            <option value="Văn học">Văn học</option>
+                            <option value="Kinh tế">Kinh tế</option>
+                            <option value="Thiếu nhi">Thiếu nhi</option>
+                            <option value="Kỹ năng">Kỹ năng</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Số lượng tồn</label>
+                        <input type="number" class="form-control" id="bookStock" value="10">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Link Hình ảnh (URL)</label>
+                        <input type="text" class="form-control" id="bookImage" placeholder="Dán link ảnh hoặc để trống">
+                        <small class="text-muted">Mẹo: Để trống sẽ lấy ảnh mặc định.</small>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+                    <button type="button" class="btn btn-teal" onclick="saveBook()">Lưu Lại</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT XỬ LÝ -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/admin-sach.js"></script> 
+</body>
+</html>
